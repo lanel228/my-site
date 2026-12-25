@@ -1,0 +1,75 @@
+<CENTER>
+<FONT SIZE="4">
+<B>Навигация по сайту:</B>
+
+<A HREF="index.html">Главная страница</A> |
+<A HREF="obzor.html">Обзор ресурсов</A> |
+<A HREF="putevoditel.html">Путеводитель</A>
+</FONT>
+</CENTER>
+<HR>
+<HTML>
+<HEAD>
+<META CHARSET="UTF-8"> <!-- 3.2: добавленный тег -->
+<TITLE>Моя домашняя страница</TITLE>
+</HEAD>
+<!-- 3.2: изменены цвета текста, фона и ссылок -->
+<BODY TEXT="#1c1c1c" BGCOLOR="#cce5ff" LINK="#0044cc" VLINK="#aa0066" ALINK="#ff4400">
+
+<CENTER>
+<!-- 3.2: тег FONT, изменён шрифт и цвет заголовка -->
+<H1><FONT FACE="Arial" COLOR="#0044cc">Приветствую на моей домашней странице!</FONT></H1>
+<!-- 3.2: бегущая строка MARQUEE -->
+<MARQUEE BGCOLOR="#ffffcc" BEHAVIOR="ALTERNATE" SCROLLAMOUNT="6">
+<FONT SIZE="5" COLOR="#aa0066"><I>Надеюсь, Вам не будет скучно...</I></FONT>
+</MARQUEE>
+</CENTER>
+
+<!-- 3.2: параметры горизонтальной линии -->
+<HR SIZE="3" WIDTH="80%" COLOR="#0044cc" NOSHADE>
+
+<P ALIGN="CENTER">Позвольте представиться: меня зовут
+<B><I>Артём</I></B>. Я люблю
+<B>детективы, баскетбол и музыку.</B>
+Терпеть не могу <B>лакрирцу.</B></P>
+
+<!-- 3.2: добавлен список -->
+<CENTER>
+<UL TYPE="SQUARE">
+<LI>Хобби: баскетбол</LI>
+<LI>Музыка: Black Metal</LI>
+<LI>Мечта: побывать в Японии</LI>
+</UL>
+</CENTER>
+
+<P><CENTER>Для тех, кто еще не знает, как я выгляжу,
+- моя фотография:</CENTER></P>
+<P><CENTER>
+<IMG SRC="Снимок экрана 2026-12-25 025810.PNG" ALT="Мое фото" WIDTH="220" BORDER="3">
+</CENTER></P>
+
+<!-- 3.3: анимированный рисунок (анимированный GIF рядом со страницей) -->
+<CENTER><IMG SRC="animation.gif" ALT="Анимация"></CENTER>
+
+<HR>
+
+<CENTER>Можете попробовать поискать информацию обо мне на
+<A HREF="https://yandex.ru" TARGET="_blank">Яндексе.</A>
+</CENTER></P>
+
+<CENTER>и напишите мне письмо на
+<A HREF="bulahov07@yandex.ru">bulahov07@yandex.ru"</A>,
+что у Вас вышло
+</CENTER>
+
+<!-- 3.3: информер (живые часы: дата и время) -->
+<CENTER>
+<FONT SIZE="2" COLOR="#555555">Информер: <SPAN ID="inf"></SPAN></FONT>
+<SCRIPT>
+function showInf(){ document.getElementById('inf').innerHTML = new Date().toLocaleString('ru-RU'); }
+setInterval(showInf, 1000); showInf();
+</SCRIPT>
+</CENTER>
+
+</BODY>
+</HTML>
